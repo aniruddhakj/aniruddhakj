@@ -8,13 +8,9 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=aniruddhakj&label=Profile%20views&color=0e75b6&style=flat" alt="aniruddhakj" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=aniruddhakj" alt="aniruddhakj-trophy" /></a> </p>
-
-- 🔭 I’m currently working on [solving Leetcode problems](https://github.com/aniruddhakj/LeetcodeAlgos)
+- 🔭 I’m currently working on [listening music](https://github.com/Okami6997/MusicSearch)
 
 - 🌱 I’m currently learning **Hardware Emulation**
-
-- 💬 Ask me about **AI, Deep Web and more!**
 
 - 📫 How to reach me **aniruddhakj100@gmail.com**
 
