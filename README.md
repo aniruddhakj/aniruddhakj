@@ -1,4 +1,4 @@
-<h1 align="center">Yo! 🤟🏽, I'm Aniruddha Krishna Jha</h1>
+<h1 align="center">Hey! I'm Aniruddha</h1>
 <h3 align="center">
     Software Engineer at&nbsp;
     <a href="https://www.expedia.com" target="_blank" rel="noreferrer" style="display:inline-block; vertical-align:middle;">
